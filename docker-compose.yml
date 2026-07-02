@@ -1,0 +1,32 @@
+services:
+  backend:
+    build: ./backend
+    volumes:
+      - ./backend:/app
+      - ./data:/data
+      - ./outputs:/outputs
+      - ../spectroscopy-tetracorder:/legacy/spectroscopy-tetracorder:ro
+    environment:
+      - PYTHONPATH=/app
+      - PY_TETRACORDER_DATA_ROOT=/data
+      - PY_TETRACORDER_OUTPUT_ROOT=/outputs
+      - PY_TETRACORDER_LEGACY_ROOT=/legacy/spectroscopy-tetracorder
+    restart: always
+
+  frontend:
+    build: ./frontend
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    restart: always
+
+  proxy:
+    image: nginx:alpine
+    ports:
+      - "25023:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - backend
+      - frontend
+    restart: always

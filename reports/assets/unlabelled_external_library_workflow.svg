@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+  <rect width="1200" height="820" fill="#f7f4ec"/>
+  <rect x="40" y="30" width="1120" height="760" rx="28" fill="#ffffff" stroke="#d8d3c8"/>
+  <text x="70" y="80" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#17324a">Unlabelled Scene vs External Library Workflow</text>
+  <text x="70" y="115" font-family="Arial, sans-serif" font-size="18" fill="#56697a">How historical Tetracorder handled unlabeled cubes, and where the current Python port still depends on scene labels.</text>
+
+  <rect x="70" y="160" width="470" height="560" rx="22" fill="#fef8ee" stroke="#e0cfa7"/>
+  <text x="95" y="205" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#7a4a12">Legacy external-library path</text>
+  <rect x="95" y="235" width="420" height="86" rx="16" fill="#fffdf7" stroke="#d9c79d"/>
+  <text x="116" y="267" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#17324a">1. External spectral library</text>
+  <text x="116" y="294" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Examples: library06 / rlib06 / splib06b family</text>
+
+  <rect x="95" y="342" width="420" height="96" rx="16" fill="#fffdf7" stroke="#d9c79d"/>
+  <text x="116" y="374" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#17324a">2. Sensor convolution</text>
+  <text x="116" y="401" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Examples: s06av95a, s06pr01a, s06emita, s06crj3a</text>
+  <text x="116" y="423" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Library is transformed to the sensor wavelength/bandpass grid</text>
+
+  <rect x="95" y="459" width="420" height="116" rx="16" fill="#fffdf7" stroke="#d9c79d"/>
+  <text x="116" y="491" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#17324a">3. Expert-system rule execution</text>
+  <text x="116" y="518" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Groups, cases, diagnostic features, must-have features,</text>
+  <text x="116" y="540" font-family="Arial, sans-serif" font-size="16" fill="#56697a">optional features, weak features, NOT features, disable files</text>
+  <text x="116" y="562" font-family="Arial, sans-serif" font-size="16" fill="#56697a">No scene GT is required for the core identification path</text>
+
+  <rect x="95" y="596" width="420" height="96" rx="16" fill="#fffdf7" stroke="#d9c79d"/>
+  <text x="116" y="628" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#17324a">4. Scene outputs</text>
+  <text x="116" y="655" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Material maps, diagnostic outputs, case/group reports,</text>
+  <text x="116" y="677" font-family="Arial, sans-serif" font-size="16" fill="#56697a">fit/depth-style evidence products</text>
+
+  <rect x="660" y="160" width="470" height="560" rx="22" fill="#eef6ff" stroke="#acc8e8"/>
+  <text x="685" y="205" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#1a4f7d">Current py-tetracorder path</text>
+  <rect x="685" y="235" width="420" height="106" rx="16" fill="#f9fcff" stroke="#b9d0ea"/>
+  <text x="706" y="267" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#17324a">1. Dataset bundle load</text>
+  <text x="706" y="294" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Cube + wavelengths + GT labels are loaded together</text>
+  <text x="706" y="316" font-family="Arial, sans-serif" font-size="16" fill="#b33a2f">If GT is missing, current scene-wide default path stops</text>
+
+  <rect x="685" y="362" width="420" height="96" rx="16" fill="#f9fcff" stroke="#b9d0ea"/>
+  <text x="706" y="394" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#17324a">2. Scene-local reference construction</text>
+  <text x="706" y="421" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Stored prototype/reference spectra are sampled from labelled pixels</text>
+  <text x="706" y="443" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Those spectra become the active working library for the run</text>
+
+  <rect x="685" y="479" width="420" height="116" rx="16" fill="#f9fcff" stroke="#b9d0ea"/>
+  <text x="706" y="511" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#17324a">3. Vectorized matching + rule layer</text>
+  <text x="706" y="538" font-family="Arial, sans-serif" font-size="16" fill="#56697a">SAM-like fit + continuum-style feature similarity</text>
+  <text x="706" y="560" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Then group/case filtering, ranked matches, NNLS mixture analysis</text>
+  <text x="706" y="582" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Legacy catalog is surfaced in the browser for interpretation</text>
+
+  <rect x="685" y="616" width="420" height="76" rx="16" fill="#f9fcff" stroke="#b9d0ea"/>
+  <text x="706" y="648" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#17324a">4. Missing bridge for unlabeled scenes</text>
+  <text x="706" y="675" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Direct specpr external-convolved vectors are not yet the main scene classifier source</text>
+
+  <path d="M540 278 L658 278" stroke="#8d7a57" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M540 392 L658 392" stroke="#8d7a57" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M540 525 L658 525" stroke="#8d7a57" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="552" y="255" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Reference-source concept is equivalent</text>
+  <text x="555" y="370" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Execution path differs</text>
+  <text x="553" y="502" font-family="Arial, sans-serif" font-size="16" fill="#56697a">Rule ideas are ported, not byte-for-byte duplicated</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#8d7a57"/>
+    </marker>
+  </defs>
+</svg>

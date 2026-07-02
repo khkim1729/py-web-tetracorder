@@ -1,0 +1,95 @@
+# HyRank Satellite Dataset Configuration
+# ※ 아래 TODO 주석이 달린 항목은 사용자가 직접 채워야 합니다.
+
+dataset_name: "hyrank_satellite"
+display_name: "HyRank Satellite"
+
+# 데이터셋 기본 정보
+info:
+  num_classes: 14
+  num_bands: 176
+  description: "HyRank hyperspectral satellite dataset for land cover classification (Heraklion, Crete, Greece)"
+
+  # TODO: 실제 센서 파장 배열로 교체하세요 (단위: μm, 176개)
+  # indian.yaml과 동일하게 μm 단위로 입력 → 코드에서 ×1000 으로 nm 변환
+  # 예시 형식:
+  #   wavelengths: [0.4085, 0.4182, ..., 2.5000]
+  wavelengths: [
+  0.427, 0.437, 0.447, 0.457, 0.468, 0.478, 0.488, 0.498, 0.508, 0.518,
+  0.529, 0.539, 0.549, 0.559, 0.569, 0.579, 0.590, 0.600, 0.610, 0.620,
+  0.630, 0.641, 0.651, 0.661, 0.671, 0.681, 0.691, 0.702, 0.712, 0.722,
+  0.732, 0.742, 0.752, 0.763, 0.773, 0.783, 0.793, 0.803, 0.813, 0.824,
+  0.834, 0.844, 0.854, 0.864, 0.875, 0.885, 0.895, 0.905, 0.915, 0.925,
+  0.933, 0.943, 0.953, 0.963, 0.973, 0.983, 0.993, 1.003, 1.013, 1.023,
+  1.033, 1.044, 1.054, 1.064, 1.074, 1.084, 1.094, 1.104, 1.114, 1.124,
+  1.134, 1.144, 1.155, 1.165, 1.175, 1.185, 1.195, 1.205, 1.215, 1.225,
+  1.235, 1.245, 1.255, 1.266, 1.276, 1.286, 1.296, 1.306, 1.316, 1.326,
+  1.336, 1.346, 1.427, 1.437, 1.447, 1.457, 1.467, 1.477, 1.488, 1.498,
+  1.508, 1.518, 1.528, 1.538, 1.548, 1.558, 1.568, 1.578, 1.588, 1.599,
+  1.609, 1.619, 1.629, 1.639, 1.649, 1.659, 1.669, 1.679, 1.689, 1.699,
+  1.710, 1.720, 1.730, 1.740, 1.750, 1.760, 1.770, 1.780, 1.790, 1.800,
+  1.810, 1.942, 1.952, 1.962, 1.972, 1.982, 1.992, 2.002, 2.012, 2.022,
+  2.032, 2.042, 2.052, 2.063, 2.073, 2.083, 2.093, 2.103, 2.113, 2.123,
+  2.133, 2.143, 2.153, 2.163, 2.174, 2.184, 2.194, 2.204, 2.214, 2.224,
+  2.234, 2.244, 2.254, 2.264, 2.274, 2.285, 2.295, 2.305, 2.315, 2.325,
+  2.335, 2.345, 2.355, 2.365, 2.375, 2.385
+  ]  # TODO: 176개 파장값 입력 (μm)
+
+# 센서 및 물리적 메타데이터
+metadata:
+  sensor: null          # TODO: 예) "Hyperion (EO-1 위성)"
+  platform: null        # TODO: 예) "위성" 또는 "항공"
+  GSD_m: null           # TODO: 공간 해상도 (미터), 예) 30
+  spectral_resolution: null   # TODO: 대역폭 (nm FWHM), 예) 10
+  wavelength_range: null      # TODO: 예) "400–2500 nm"
+  original_bands: null        # TODO: 원본 밴드 수, 예) 242
+  used_bands: 176             # 실제 사용 밴드 수
+  removed_bands: null         # TODO: 제거된 밴드 수
+
+# 장면별 파일 정보 (2개 장면 공통 yaml에서 관리)
+scenes:
+  dioni:
+    data_file: "hyrank_satellite/Dioni.tif"
+    gt_file: "hyrank_satellite/Dioni_GT.tif"
+    image_shape: [250, 1376, 176]   # H, W, C
+    # GT에 실제 존재하는 클래스 ID (0=배경 제외)
+    present_class_ids: [1, 2, 3, 4, 5, 7, 9, 10, 11, 12, 13, 14]
+
+  loukia:
+    data_file: "hyrank_satellite/Loukia.tif"
+    gt_file: "hyrank_satellite/Loukia_GT.tif"
+    image_shape: [249, 945, 176]    # H, W, C
+    # GT에 실제 존재하는 클래스 ID (0=배경 제외)
+    present_class_ids: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+
+# 클래스 정보 (14개, 두 장면 공통)
+# TODO: 아래 클래스명을 실제 데이터셋 정의에 맞게 확인·수정하세요
+classes:
+  names: [
+    "Dense Urban Fabric",
+    "Mineral Extraction Sites",
+    "Non Irrigated Arable Land",
+    "Fruit Trees",
+    "Olive Groves",
+    "Broad-leaved Forest",
+    "Coniferous Forest",
+    "Mixed Forest",
+    "Dense Sclerophyllous Vegetation",
+    "Sparce Sclerophyllous Vegetation",
+    "Sparcely Vegetated Areas",
+    "Rocks and Sand",
+    "Water",
+    "Coastal Water"
+  ]
+
+# 데이터 키 매핑 (GeoTIFF는 변수명 불필요, 참고용)
+data_keys:
+  gt_pixel_value_background: 0   # 배경으로 무시할 픽셀값
+
+# 데이터셋별 특수 처리
+special_processing:
+  remove_water_absorption_bands: false
+  # TODO: 제거할 밴드 인덱스 목록 (0-based), 예) [104, 150, ...]
+  water_bands: []
+  remove_noisy_bands: false
+  noisy_bands: []

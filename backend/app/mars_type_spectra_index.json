@@ -1,0 +1,281 @@
+[
+  {
+    "name": "Hematite",
+    "slug": "crism_typespec_hematite",
+    "category": "Iron oxides and primary silicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_hematite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_hematite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Mg-Olivine",
+    "slug": "crism_typespec_mg_olivine",
+    "category": "Iron oxides and primary silicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_mg_olivine.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_mg_olivine.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Fe-Olivine",
+    "slug": "crism_typespec_fe_olivine",
+    "category": "Iron oxides and primary silicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_fe_olivine.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_fe_olivine.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Plagioclase",
+    "slug": "crism_typespec_plagioclase",
+    "category": "Iron oxides and primary silicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_plagioclase.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_plagioclase.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Low-Ca Pyroxene",
+    "slug": "crism_typespec_lcp",
+    "category": "Iron oxides and primary silicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_lcp.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_lcp.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "High-Ca Pyroxene",
+    "slug": "crism_typespec_hcp",
+    "category": "Iron oxides and primary silicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_hcp.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_hcp.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "H2O Ice",
+    "slug": "crism_typespec_h2o_ice",
+    "category": "Ices",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_h2o_ice.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_h2o_ice.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "CO2 Ice",
+    "slug": "crism_typespec_co2_ice",
+    "category": "Ices",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_co2_ice.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_co2_ice.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Monohydrated sulfate",
+    "slug": "crism_typespec_mono_hyd_sulf",
+    "category": "Sulfates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_mono_hyd_sulf.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_mono_hyd_sulf.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Alunite",
+    "slug": "crism_typespec_alunite",
+    "category": "Sulfates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_alunite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_alunite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Hydroxylated Fe-sulfate",
+    "slug": "crism_typespec_hydrox_fe_sulf",
+    "category": "Sulfates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_hydrox_fe_sulf.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_hydrox_fe_sulf.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Jarosite",
+    "slug": "crism_typespec_jarosite",
+    "category": "Sulfates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_jarosite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_jarosite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Polyhydrated sulfate",
+    "slug": "crism_typespec_poly_hyd_sulf",
+    "category": "Sulfates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_poly_hyd_sulf.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_poly_hyd_sulf.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Gypsum",
+    "slug": "crism_typespec_gypsum",
+    "category": "Sulfates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_gypsum.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_gypsum.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Bassanite",
+    "slug": "crism_typespec_bassanite",
+    "category": "Sulfates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_bassanite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_bassanite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Kaolinite",
+    "slug": "crism_typespec_kaolinite",
+    "category": "Phyllosilicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_kaolinite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_kaolinite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Al-Smectite",
+    "slug": "crism_typespec_al_smectite",
+    "category": "Phyllosilicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_al_smectite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_al_smectite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Margarite",
+    "slug": "crism_typespec_margarite",
+    "category": "Phyllosilicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_margarite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_margarite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Illite/Muscovite",
+    "slug": "crism_typespec_illite_muscovite",
+    "category": "Phyllosilicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_illite_muscovite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_illite_muscovite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Fe-Smectite",
+    "slug": "crism_typespec_fe_smectite",
+    "category": "Phyllosilicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_fe_smectite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_fe_smectite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Mg-Smectite",
+    "slug": "crism_typespec_mg_smectite",
+    "category": "Phyllosilicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_mg_smectite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_mg_smectite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Talc",
+    "slug": "crism_typespec_talc",
+    "category": "Phyllosilicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_talc.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_talc.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Serpentine",
+    "slug": "crism_typespec_serpentine",
+    "category": "Phyllosilicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_serpentine.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_serpentine.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Chlorite",
+    "slug": "crism_typespec_chlorite",
+    "category": "Phyllosilicates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_chlorite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_chlorite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Mg-Carbonate",
+    "slug": "crism_typespec_mg_carbonate",
+    "category": "Carbonates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_mg_carbonate.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_mg_carbonate.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Ca/Fe-Carbonate",
+    "slug": "crism_typespec_fe_ca_carbonate",
+    "category": "Carbonates",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_fe_ca_carbonate.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_fe_ca_carbonate.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Prehnite",
+    "slug": "crism_typespec_prehnite",
+    "category": "Other hydrated silicates and halides",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_prehnite.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_prehnite.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Hydrated Silica",
+    "slug": "crism_typespec_hydrated_silica",
+    "category": "Other hydrated silicates and halides",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_hydrated_silica.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_hydrated_silica.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Epidote",
+    "slug": "crism_typespec_epidote",
+    "category": "Other hydrated silicates and halides",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_epidote.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_epidote.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Analcime",
+    "slug": "crism_typespec_analcime",
+    "category": "Other hydrated silicates and halides",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_analcime.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_analcime.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  },
+  {
+    "name": "Chloride",
+    "slug": "crism_typespec_chloride",
+    "category": "Other hydrated silicates and halides",
+    "label_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_chloride.lbl",
+    "data_url": "https://pds-geosciences.wustl.edu/mro/mro-m-crism-4-typespec-v1/mrocr_8001/data/crism_typespec_chloride.tab",
+    "library_url": "https://crismtypespectra.rsl.wustl.edu/",
+    "ratio_note": "Type spectra are provided as Ratioed I/F plus numerator and denominator views. The denominator is a spectrally bland local unit selected from the same CRISM observation and detector column."
+  }
+]

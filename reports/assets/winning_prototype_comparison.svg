@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+  <rect width="960" height="520" fill="#f8fbff"/>
+  <rect x="60" y="50" width="840" height="360" rx="18" fill="#ffffff" stroke="#c9d8e8" stroke-width="2"/>
+  <line x1="120" y1="360" x2="860" y2="360" stroke="#425466" stroke-width="2"/>
+  <line x1="120" y1="360" x2="120" y2="100" stroke="#425466" stroke-width="2"/>
+  <text x="490" y="398" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#23384d">Wavelength</text>
+  <text x="36" y="232" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#23384d" transform="rotate(-90 36 232)">Reflectance</text>
+
+  <polyline fill="none" stroke="#d24f2e" stroke-width="4"
+    points="130,300 180,260 230,270 280,220 330,235 380,250 430,190 480,170 530,215 580,225 630,185 680,210 730,265 780,245 830,215"/>
+  <polyline fill="none" stroke="#2a67c7" stroke-width="4" stroke-dasharray="10 8"
+    points="130,290 180,250 230,258 280,214 330,228 380,245 430,198 480,180 530,206 580,217 630,194 680,218 730,255 780,238 830,208"/>
+
+  <line x1="280" y1="360" x2="280" y2="214" stroke="#5c7289" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="480" y1="360" x2="480" y2="180" stroke="#5c7289" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="630" y1="360" x2="630" y2="194" stroke="#5c7289" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <circle cx="280" cy="220" r="7" fill="#d24f2e"/>
+  <circle cx="280" cy="214" r="7" fill="#2a67c7"/>
+  <circle cx="480" cy="170" r="7" fill="#d24f2e"/>
+  <circle cx="480" cy="180" r="7" fill="#2a67c7"/>
+  <circle cx="630" cy="185" r="7" fill="#d24f2e"/>
+  <circle cx="630" cy="194" r="7" fill="#2a67c7"/>
+
+  <rect x="625" y="86" width="230" height="86" rx="12" fill="#fff8ef" stroke="#e2c18b"/>
+  <text x="645" y="114" font-family="Arial, sans-serif" font-size="18" fill="#23384d">Winning prototype</text>
+  <text x="645" y="140" font-family="Arial, sans-serif" font-size="15" fill="#4a6075">Best-scoring stored reference</text>
+  <text x="645" y="160" font-family="Arial, sans-serif" font-size="15" fill="#4a6075">after blended similarity</text>
+
+  <rect x="160" y="86" width="250" height="86" rx="12" fill="#fff1ec" stroke="#ecb0a0"/>
+  <text x="180" y="114" font-family="Arial, sans-serif" font-size="18" fill="#23384d">Clicked pixel</text>
+  <text x="180" y="140" font-family="Arial, sans-serif" font-size="15" fill="#4a6075">Measured spectrum from the scene</text>
+  <text x="180" y="160" font-family="Arial, sans-serif" font-size="15" fill="#4a6075">at the selected image coordinate</text>
+
+  <rect x="160" y="432" width="660" height="54" rx="12" fill="#eef5fb" stroke="#c9d8e8"/>
+  <text x="190" y="466" font-family="Arial, sans-serif" font-size="17" fill="#23384d">
+    Comparison idea: the orange curve is the observed pixel, the blue dashed curve is the best-matching stored reference.
+  </text>
+</svg>
